@@ -125,8 +125,7 @@ export default function Portfolio() {
 
       {/* Footer */}
       <footer className="py-12 border-t border-white/5 text-center text-gray-600 text-sm bg-black">
-        <p>© 2024 Rabi Ghimire. All rights reserved.</p>
-        <p className="mt-2 text-xs">Built with Next.js & Tailwind</p>
+        <p>© {new Date().getFullYear()} Rabi Ghimire. All rights reserved.</p>
       </footer>
     </main>
   );
